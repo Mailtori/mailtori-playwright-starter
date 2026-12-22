@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment secrets (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Playwright artifacts
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+
+# Logs & OS files
+*.log
+.DS_Store
