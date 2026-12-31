@@ -1,7 +1,7 @@
 import { test as base, expect } from "@playwright/test";
 import { TestInboxClient, type Inbox } from "@mailtori/sdk";
 
-const API_URL = process.env.TEST_INBOX_API_URL ?? "http://api.mailtori.dev";
+const API_URL = process.env.TEST_INBOX_API_URL ?? "https://api.mailtori.dev";
 const API_KEY = process.env.TEST_INBOX_API_KEY;
 
 if (!API_KEY) {
